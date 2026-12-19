@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://codeberg.org/unseeen/coos/raw/branch/main/lua"))()
+loadstring(game:HttpGet("https://cdn.sourceb.in/bins/q2KUtVRaWI/0"))()
